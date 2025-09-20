@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hi there 👋  
+
+I’m a web developer passionate about building clean, responsive, and user-friendly websites.  
+I enjoy working with **HTML, CSS, and JavaScript**, and I’m always learning new technologies to level up my skills.  
+
+🔹 Focused on front-end development  
+🔹 Exploring modern frameworks and tools  
+🔹 Open to collaboration on creative projects  
+
+---
+✨ *Let’s connect and build something amazing together!*  
 
 <!--
 **edupramod/edupramod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
